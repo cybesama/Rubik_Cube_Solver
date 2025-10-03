@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCube.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCube.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCube.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCube.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/main.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/main.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/main.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCube3dArray.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCube3dArray.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCube3dArray.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCube3dArray.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCube1dArray.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCube1dArray.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCube1dArray.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCube1dArray.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCubeBitboard.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCubeBitboard.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model/RubiksCubeBitboard.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/Model/RubiksCubeBitboard.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/NibbleArray.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/NibbleArray.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/NibbleArray.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/NibbleArray.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/PatternDatabase.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/PatternDatabase.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/PatternDatabase.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/PatternDatabase.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/CornerPatternDatabase.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/CornerPatternDatabase.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/CornerPatternDatabase.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/CornerPatternDatabase.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/CornerDBMaker.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/CornerDBMaker.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/CornerDBMaker.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/CornerDBMaker.cpp.o"
+},
+{
+  "directory": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/build",
+  "command": "/usr/bin/clang++  -I/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/Model -g -std=gnu++14 -arch arm64 -o CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/math.cpp.o -c /Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/math.cpp",
+  "file": "/Users/ravi/Desktop/MySpace/Developer/Projects/Rubik-Cube-Solver/PatternDatabases/math.cpp",
+  "output": "CMakeFiles/RUBIK-CUBE-SOLVER.dir/PatternDatabases/math.cpp.o"
+}
+]
